@@ -1,0 +1,27 @@
+﻿site_name: Exspeedite Help Center
+site_description: Official documentation for Exspeedite users and developers
+repo_url: https://github.com/stjmelliott/exspeedite-help
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+extra_css:
+  - assets/css/lifeboat-neon.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
