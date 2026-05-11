@@ -1,46 +1,35 @@
-﻿:root {
-  --neon-green: #39ff14;
-  --neon-cyan: #00f5ff;
-  --deep-bg: #0a0f0a;
-  --glass: rgba(25, 45, 25, 0.92);
-  --glass-border: rgba(57, 255, 20, 0.35);
+﻿body {
+  background-color: #0a0f0a !important;
+  color: #ddffdd !important;
+  font-family: 'Segoe UI', system-ui, sans-serif;
 }
 
-/* Base styling */
-body, .md-main__inner {
-  background-color: var(--deep-bg) !important;
-  background-image: 
-    linear-gradient(rgba(57,255,20,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(57,255,20,0.03) 1px, transparent 1px) !important;
-  background-size: 40px 40px;
+h1, h2, h3 {
+  color: #39ff14 !important;
+  text-shadow: 0 0 15px #39ff14;
 }
 
-/* Glass cards */
-.md-typeset .admonition, .md-content, .md-card {
-  background: var(--glass) !important;
-  border: 1px solid var(--glass-border) !important;
-  border-radius: 22px !important;
-  backdrop-filter: blur(24px);
-  box-shadow: 0 25px 70px rgba(0,0,0,0.9),
-              inset 0 0 60px rgba(57,255,20,0.15) !important;
+div[style*="background"] {
+  background: rgba(25, 45, 25, 0.95) !important;
+  border: 2px solid #39ff14 !important;
+  box-shadow: 0 0 25px rgba(57, 255, 20, 0.4);
 }
 
-/* Headings */
-h1, h2, h3 { 
-  color: var(--neon-green) !important;
-  text-shadow: 0 0 20px var(--neon-green);
+a {
+  color: #00f5ff !important;
 }
 
-/* Top header */
-.md-header {
-  background: linear-gradient(135deg, #1f3a1f 0%, #0f1f0f 100%) !important;
-  border-bottom: 2px solid var(--neon-green);
-}
-
-/* Links */
-a, .md-button {
-  color: var(--neon-cyan) !important;
-}
 a:hover {
-  text-shadow: 0 0 15px var(--neon-cyan);
+  color: white !important;
+  text-shadow: 0 0 10px #00f5ff;
+}
+
+/* Make the whole page feel more like the Command Deck */
+.markdown-body {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 40px;
+  background: rgba(10, 15, 10, 0.95);
+  border: 1px solid rgba(57, 255, 20, 0.3);
+  border-radius: 12px;
 }
